@@ -4,7 +4,7 @@ Atividade prática realizada no Cisco Packet Tracer, durante o curso **Dispositi
 
 ## 📷 Topologia
 
-[Topologia geral](LINK_DA_IMAGEM) ([image](LINK_DA_IMAGEM_RAW))
+<img src="imagens/topologia-geral.png" alt="Topologia geral" >
 
 ## 🎯 Objetivos
 
