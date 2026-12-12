@@ -1,8 +1,6 @@
 # 🔐 Configurar Segurança de Rede Wireless
 
-**Curso:** Segurança de Endpoint  
-**Programa:** Mulher Digital  
-**Ferramenta:** Cisco Packet Tracer
+Atividade prática realizada no Cisco Packet Tracer, durante o curso Segurança de Endpoint, na participação do programa Mulher Digital, com o objetivo de configurar a segurança no roteador de uma rede sem fio.
 
 ## 🎯 Objetivos
 
