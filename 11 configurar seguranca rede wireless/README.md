@@ -16,7 +16,7 @@
 
 A atividade apresenta uma rede doméstica com um roteador wireless, computadores, notebooks e dispositivos IoT, como webcam, sirene e fechadura inteligente.
 
-<img src="img-topologia-geral.png" alt="Topologia da rede">
+<img src="imagens/img-topologia-geral.png" alt="Topologia da rede">
 
 ## 📋 Cenário
 
@@ -49,9 +49,9 @@ As configurações aplicadas foram:
 
 A transmissão do SSID foi habilitada para permitir que os dispositivos encontrem a rede. Ocultar o nome da rede não representa, por si só, uma proteção eficaz contra ataques.
 
-![Configuração do SSID](imagens/img-configuracao-ssid.png)
+<img src="imagens/img-configuracao-ssid.png" alt="Configuração do SSID" >
 
-![Segurança das redes wireless](imagens/img-configurar-seguranca-redes-wireless.png)
+<img src="imagens/img-configurar-seguranca-redes-wireless.png" alt="Segurança das redes wireless" >
 
 ### 3. Configuração da rede de convidados (GuestNet)
 
@@ -65,7 +65,7 @@ A rede de convidados foi habilitada nas três redes sem fio do roteador, utiliza
 
 Essa configuração permite disponibilizar uma rede separada para visitantes, com autenticação e proteção por senha.
 
-![Configuração de segurança da GuestNet](imagens/img-configurar-seguranca-rede-wireless-guestnet.png)
+<img src="imagens/img-configurar-seguranca-rede-wireless-guestnet.png" alt="Configuração de segurança da GuestNet" >
 
 ### 4. Conexão dos clientes wireless e dispositivos IoT
 
@@ -84,11 +84,11 @@ Os dispositivos IoT foram configurados para utilizar a rede HomeNet, com autenti
 
 Também foi utilizada a configuração DHCP para obter automaticamente os endereços IP da rede doméstica.
 
-![Conectividade sem fio HomeNet](imagens/img-conectividade-sem-fio-homenet.png)
+<img src="imagens/img-conectividade-sem-fio-homenet.png" alt="Conectividade sem fio HomeNet">
 
-![Conectividade sem fio GuestNet](imagens/img-conectividade-sem-fio-guestnet.png)
+<img src="imagens/img-conectividade-sem-fio-guestnet.png" alt="Conectividade sem fio GuestNet">
 
-![Conectividade dos dispositivos IoT](imagens/img-conectividade-sem-fio-iot.png)
+<img src="imagens/img-conectividade-sem-fio-iot.png" alt="Conectividade dos dispositivos IoT">
 
 ### 5. Verificação da conectividade e isolamento das redes
 
@@ -114,9 +114,9 @@ As imagens abaixo registram as principais etapas de configuração e verificaç�
 - Configuração da rede de convidados.
 - Conexão dos notebooks e dispositivos IoT.
 
-![Alteração da senha do roteador](imagens/atv-alteracao-senha-roteador.png)
+<img src="imagens/atv-alteracao-senha-roteador.png" alt="Alteração da senha do roteador">
 
-![Gerenciamento remoto desativado](imagens/atv-gerenciamento-remoto-desativado.png)
+<img src="imagens/atv-gerenciamento-remoto-desativado.png" alt="Gerenciamento remoto desativado">
 
 ## 📚 Conceitos praticados
 
@@ -139,4 +139,4 @@ A prática reforçou como configurações simples, quando aplicadas corretamente
 
 ## 📁 Arquivo da atividade
 
-`atividade.pka`
+`atv-configurar-fortalecimento-e-seguranca-do-roteador-sem-fio.pka`
