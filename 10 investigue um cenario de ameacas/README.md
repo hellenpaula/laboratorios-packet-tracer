@@ -112,8 +112,6 @@ Durante as investigações, pude observar a importância de configurar corretame
 
 Também pude aprofundar meus conhecimentos sobre os serviços DHCP e DNS, compreendendo como configurações desses serviços podem ser utilizadas em cenários de ataques e redirecionamento de usuários.
 
-A atividade reforçou a importância da análise de vulnerabilidades, da configuração adequada dos dispositivos e da conscientização dos usuários como medidas fundamentais para a prevenção de ameaças digitais.
-
 ## 📁 Arquivo da atividade
 
 - `atv-investigue-um-cenario-de-ameacas.pka` — arquivo da atividade realizada no Cisco Packet Tracer.
