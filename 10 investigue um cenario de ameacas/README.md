@@ -49,8 +49,6 @@ Durante a atividade, foram realizados:
 - Inclusão do endereço `pix.example.com` na mensagem.
 - Preparação do envio para três usuários da rede.
 
-**Observação:** durante essa etapa, ocorreu um problema no envio dos e-mails pelo ambiente do Packet Tracer. Dessa forma, não foi possível concluir o recebimento das mensagens pelos dispositivos de destino nem a simulação do acesso ao endereço pelos usuários. A mensagem elaborada foi registrada por meio de uma captura de tela.
-
 **Vulnerabilidade explorada no cenário:** engenharia social, utilizando mensagens fraudulentas para induzir usuários a acessar endereços mal-intencionados.
 
 ### Parte 3 – Vulnerabilidade de rede sem fio e DNS
