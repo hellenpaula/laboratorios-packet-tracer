@@ -84,8 +84,6 @@ A atividade permitiu investigar diferentes vulnerabilidades e observar como conf
 
 ### Parte 3 – Rede sem fio e DNS
 
-<img src="imagens/img-rede-wifi-falsa.png" alt="Conexão à rede Wi-Fi falsa" >
-
 <img src="imagens/img-config-endereco-dispositivos-cafe" alt="Conexão à rede Wi-Fi falsa" >
 
 ## 🧠 Conceitos praticados
