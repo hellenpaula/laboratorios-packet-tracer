@@ -1,6 +1,6 @@
 # 🔐 Controle de Acesso
 
-Atividade prática realizada no Cisco Packet Tracer, durante o curso **Segurança de Endpoint**, na participação do programa **Mulher Digital**, com o objetivo de configurar mecanismos de autenticação e autorização para controlar o acesso de usuários a redes sem fio e serviços de rede, como e-mail e FTP.
+Atividade prática realizada no Cisco Packet Tracer, durante o curso **Defesa de Rede**, na participação do programa **Mulher Digital**, com o objetivo de configurar mecanismos de autenticação e autorização para controlar o acesso de usuários a redes sem fio e serviços de rede, como e-mail e FTP.
 
 ## 📷 Topologia
 
