@@ -1,6 +1,6 @@
 # 🏠 Segurança Física com Dispositivos IoT
 
-Atividade prática realizada no Cisco Packet Tracer, durante o curso **Segurança de Endpoint**, na participação do programa **Mulher Digital**, com o objetivo de configurar dispositivos de Internet das Coisas (IoT) para reforçar a segurança residencial, permitindo seu monitoramento e controle por meio de um servidor de registro remoto.
+Atividade prática realizada no Cisco Packet Tracer, durante o curso **Defesa de Rede**, na participação do programa **Mulher Digital**, com o objetivo de configurar dispositivos de Internet das Coisas (IoT) para reforçar a segurança residencial, permitindo seu monitoramento e controle por meio de um servidor de registro remoto.
 
 ## 📷 Topologia
 
