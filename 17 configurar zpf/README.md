@@ -1,6 +1,6 @@
 # 🛡️ Atividade – Configure um ZPF
 
-Atividade tutorada realizada no **Packet Tracer**, com foco na configuração de um firewall baseado em zonas (Zone-Based Policy Firewall – ZPF) no roteador R3.
+Atividade tutorada realizada no **Cisco Packet Tracer**, durante o curso **Defesa de Rede**, na participação do programa **Mulher Digital**, com foco na configuração de um firewall baseado em zonas (Zone-Based Policy Firewall – ZPF) no roteador R3.
 
 ## 📷 Topologia
 
