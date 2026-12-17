@@ -44,22 +44,22 @@ copy startup-config tftp
 
 Os arquivos foram enviados com os nomes `MDF-1_vlan.dat` e `MDF-1_startup-config`.
 
-<img src="/imagens/img-habilitar-servico-tftp-no-servidor-ftp.png" alt="Habilitação do serviço TFTP">
+<img src="imagens/img-habilitar-servico-tftp-no-servidor-ftp.png" alt="Habilitação do serviço TFTP">
 
-<img src="/imagens/img-carregar-vlan.dat-e-arquivos-inicializacao-para-tftp.png" alt="Envio dos arquivos para o TFTP">
+<img src="imagens/img-carregar-vlan.dat-e-arquivos-inicializacao-para-tftp.png" alt="Envio dos arquivos para o TFTP">
 
-<img src="/imagens/img-verificar-arquivos-no-servidor-tftp.png" alt="Verificação dos arquivos no servidor TFTP">
+<img src="imagens/img-verificar-arquivos-no-servidor-tftp.png" alt="Verificação dos arquivos no servidor TFTP">
 
 
 **3. Substituição do switch**
 
 Foi adicionado o equipamento `spare-switch_01` ao rack, com suas interfaces inicialmente desativadas. Em seguida, as conexões físicas do MDF-1 foram transferidas para as mesmas portas do novo switch, respeitando o mapeamento original.
 
-<img src="/imagens/img-adicionando-novo-switch1.png" alt="Adição do switch sobressalente">
+<img src="imagens/img-adicionando-novo-switch1.png" alt="Adição do switch sobressalente">
 
-<img src="/imagens/img-adicionando-novo-switch2.png" alt="Instalação do novo switch">
+<img src="imagens/img-adicionando-novo-switch2.png" alt="Instalação do novo switch">
 
-<img src="/imagens/img-movendo-conexoes-do-switch-mdf1-para-novo-switch.png" alt="Transferência das conexões">
+<img src="imagens/img-movendo-conexoes-do-switch-mdf1-para-novo-switch.png" alt="Transferência das conexões">
 
 **4. Configuração inicial e restauração**
 
@@ -70,7 +70,7 @@ No novo switch, foram configurados manualmente os parâmetros necessários para 
 - Interface Fa0/1 como porta de acesso na VLAN 75.
 - Interface G0/1 como trunk, com VLAN nativa 99.
 
-<img src="/imagens/configurar-reposicao-switch01.png" alt="Configuração inicial do switch sobressalente">
+<img src="imagens/configurar-reposicao-switch01.png" alt="Configuração inicial do switch sobressalente">
 Após testar a conectividade com o servidor TFTP (`192.168.75.2`), os arquivos de backup foram recuperados:
 
 ```bash
@@ -80,15 +80,15 @@ copy tftp startup-config
 
 O arquivo `MDF-1_vlan.dat` foi restaurado como `vlan.dat`, e o arquivo `MDF-1_startup-config` como `startup-config`.
 
-<img src="/imagens/img-dowload-arquivos-vlan.dat-e-startupconfig-do-tftp.png" alt="Download dos arquivos do TFTP">
+<img src="imagens/img-dowload-arquivos-vlan.dat-e-startupconfig-do-tftp.png" alt="Download dos arquivos do TFTP">
 
 **5. Reinicialização e verificação**
 
 O comando `reload` foi utilizado para reiniciar o switch e carregar a configuração restaurada. Após a inicialização, foram executados os comandos `show vlan` e `show ip interface brief` para verificar as VLANs e o estado das interfaces.
 
-<img src="/imagens/img3-recarregar-e-verificar-configuracao-do-switch.png" alt="Reinicialização e restauração – Parte 3">
+<img src="imagens/img3-recarregar-e-verificar-configuracao-do-switch.png" alt="Reinicialização e restauração – Parte 3">
 
-<img src="/imagens/img-verificacao-vlan-e-portas.png" alt="Verificação das VLANs e portas">
+<img src="imagens/img-verificacao-vlan-e-portas.png" alt="Verificação das VLANs e portas">
 
 ## 🧪 Resultados
 
