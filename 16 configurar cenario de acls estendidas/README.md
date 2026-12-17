@@ -1,6 +1,6 @@
 # 🔐 Atividade 16 – Configurar Cenário de ACLs Estendidas 1
 
-Laboratório prático do curso **Segurança de Endpoint**, realizado no **Packet Tracer**, com foco na configuração, aplicação e verificação de ACLs estendidas numeradas e nomeadas.
+Atividade prática realizada no **Cisco Packet Tracer**, durante o curso **Defesa de Rede**, na participação do programa **Mulher Digital**, com foco na configuração, aplicação e verificação de ACLs estendidas numeradas e nomeadas.
 
 ## 📷 Topologia
 

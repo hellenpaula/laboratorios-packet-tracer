@@ -1,6 +1,6 @@
 # 🔒 Configurar ACLs IPv4 Padrão Numeradas
 
-Atividade prática realizada no Cisco Packet Tracer, durante o curso **Segurança de Endpoint**, na participação do programa **Mulher Digital**, com o objetivo de configurar listas de controle de acesso (ACLs) padrão numeradas para restringir o tráfego entre redes, conforme políticas de segurança estabelecidas.
+Atividade prática realizada no Cisco Packet Tracer, durante o curso **Defesa de Rede**, na participação do programa **Mulher Digital**, com o objetivo de configurar listas de controle de acesso (ACLs) padrão numeradas para restringir o tráfego entre redes, conforme políticas de segurança estabelecidas.
 
 ## 📷 Topologia
 
