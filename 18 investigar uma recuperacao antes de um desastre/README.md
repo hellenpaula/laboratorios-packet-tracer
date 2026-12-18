@@ -1,6 +1,6 @@
 # 🔄 Atividade 18 – Investigar uma Recuperação antes de um Desastre
 
-Atividade prática realizada no **Cisco Packet Tracer**, durante o curso **Defesa de Rede**, na participação do programa **Mulher Digital**, com foco no backup e na restauração de configurações de um switch após uma falha de equipamento.
+Atividade prática realizada no **Cisco Packet Tracer**, durante o curso **Gerenciamento de Ameaças Cibernéticas**, na participação do programa **Mulher Digital**, com foco no backup e na restauração de configurações de um switch após uma falha de equipamento.
 
 ## 📷 Topologia
 
